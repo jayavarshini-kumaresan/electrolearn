@@ -1,0 +1,249 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Global default-deny safety net
+    match /{document=**} {
+      allow read, write: if false;
+    }
+
+    function isValidId(id) {
+      return id is string && id.size() >= 1 && id.size() <= 128 && id.matches('^[a-zA-Z0-9_\\-]+$');
+    }
+
+    function incoming() {
+      return request.resource.data;
+    }
+
+    function existing() {
+      return resource.data;
+    }
+
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    function isVerified() {
+      return isSignedIn() && request.auth.token.email_verified == true;
+    }
+
+    function isOwner(userId) {
+      return isSignedIn() && request.auth.uid == userId;
+    }
+
+    function isBoundedStringList(arr, maxLen) {
+      return arr is list && arr.size() <= maxLen && (arr.size() == 0 || (arr[0] is string && arr[0].size() <= 128));
+    }
+
+    function isValidUserProfile(data, userId) {
+      return data.keys().hasAll([
+        'uid', 'displayName', 'level', 'dailyGoalMinutes', 'totalLearningMinutes',
+        'currentStreak', 'longestStreak', 'enrolledPathIds', 'completedLessonIds',
+        'completedExperimentIds', 'startedProjectIds', 'completedProjectIds',
+        'unlockedBadgeIds', 'recentTopicIds', 'joinedAt', 'updatedAt'
+      ]) && data.keys().hasOnly([
+        'uid', 'displayName', 'photoURL', 'level', 'dailyGoalMinutes', 'totalLearningMinutes',
+        'currentStreak', 'longestStreak', 'lastActiveDate', 'enrolledPathIds', 'completedLessonIds',
+        'completedExperimentIds', 'startedProjectIds', 'completedProjectIds',
+        'unlockedBadgeIds', 'recentTopicIds', 'joinedAt', 'updatedAt'
+      ]) &&
+      data.uid is string && data.uid == request.auth.uid && data.uid == userId &&
+      data.displayName is string && data.displayName.size() >= 1 && data.displayName.size() <= 80 &&
+      (!('photoURL' in data) || (data.photoURL is string && data.photoURL.size() <= 512)) &&
+      data.level in ['Beginner', 'Intermediate', 'Advanced'] &&
+      data.dailyGoalMinutes is number && data.dailyGoalMinutes >= 5 && data.dailyGoalMinutes <= 480 &&
+      data.totalLearningMinutes is number && data.totalLearningMinutes >= 0 && data.totalLearningMinutes <= 1000000 &&
+      data.currentStreak is number && data.currentStreak >= 0 && data.currentStreak <= 10000 &&
+      data.longestStreak is number && data.longestStreak >= 0 && data.longestStreak <= 10000 &&
+      (!('lastActiveDate' in data) || (data.lastActiveDate is string && data.lastActiveDate.size() <= 10)) &&
+      isBoundedStringList(data.enrolledPathIds, 100) &&
+      isBoundedStringList(data.completedLessonIds, 500) &&
+      isBoundedStringList(data.completedExperimentIds, 200) &&
+      isBoundedStringList(data.startedProjectIds, 200) &&
+      isBoundedStringList(data.completedProjectIds, 200) &&
+      isBoundedStringList(data.unlockedBadgeIds, 100) &&
+      isBoundedStringList(data.recentTopicIds, 50) &&
+      data.joinedAt is timestamp &&
+      data.updatedAt is timestamp;
+    }
+
+    function isValidPrivateInfo(data, userId) {
+      return data.keys().hasAll(['uid', 'email', 'updatedAt']) &&
+        data.keys().hasOnly(['uid', 'email', 'updatedAt']) &&
+        data.uid is string && data.uid == request.auth.uid && data.uid == userId &&
+        data.email is string && data.email.size() >= 3 && data.email.size() <= 254 &&
+        data.updatedAt is timestamp;
+    }
+
+    function isValidBookmark(data, userId) {
+      return data.keys().hasAll(['uid', 'itemId', 'itemType', 'title', 'category', 'createdAt']) &&
+        data.keys().hasOnly(['uid', 'itemId', 'itemType', 'title', 'category', 'createdAt']) &&
+        data.uid is string && data.uid == request.auth.uid && data.uid == userId &&
+        isValidId(data.itemId) &&
+        data.itemType in ['lesson', 'component', 'law', 'topic', 'project'] &&
+        data.title is string && data.title.size() >= 1 && data.title.size() <= 140 &&
+        data.category is string && data.category.size() >= 1 && data.category.size() <= 80 &&
+        data.createdAt is timestamp;
+    }
+
+    function isValidNote(data, userId) {
+      return data.keys().hasAll(['uid', 'topicId', 'topicTitle', 'content', 'createdAt', 'updatedAt']) &&
+        data.keys().hasOnly(['uid', 'topicId', 'topicTitle', 'content', 'createdAt', 'updatedAt']) &&
+        data.uid is string && data.uid == request.auth.uid && data.uid == userId &&
+        isValidId(data.topicId) &&
+        data.topicTitle is string && data.topicTitle.size() >= 1 && data.topicTitle.size() <= 140 &&
+        data.content is string && data.content.size() >= 1 && data.content.size() <= 2000 &&
+        data.createdAt is timestamp &&
+        data.updatedAt is timestamp;
+    }
+
+    function isValidQuizAttempt(data, userId) {
+      return data.keys().hasAll([
+        'uid', 'mode', 'topicId', 'topicTitle', 'score', 'totalQuestions',
+        'accuracy', 'durationSeconds', 'weakTopics', 'createdAt'
+      ]) && data.keys().hasOnly([
+        'uid', 'mode', 'topicId', 'topicTitle', 'score', 'totalQuestions',
+        'accuracy', 'durationSeconds', 'weakTopics', 'createdAt'
+      ]) &&
+      data.uid is string && data.uid == request.auth.uid && data.uid == userId &&
+      data.mode is string && data.mode.size() >= 1 && data.mode.size() <= 60 &&
+      data.topicId is string && data.topicId.size() >= 1 && data.topicId.size() <= 128 &&
+      data.topicTitle is string && data.topicTitle.size() >= 1 && data.topicTitle.size() <= 140 &&
+      data.score is number && data.score >= 0 && data.score <= 200 &&
+      data.totalQuestions is number && data.totalQuestions >= 1 && data.totalQuestions <= 200 &&
+      data.accuracy is number && data.accuracy >= 0 && data.accuracy <= 100 &&
+      data.durationSeconds is number && data.durationSeconds >= 0 && data.durationSeconds <= 86400 &&
+      isBoundedStringList(data.weakTopics, 50) &&
+      data.createdAt is timestamp;
+    }
+
+    function isValidSavedCircuit(data, userId) {
+      return data.keys().hasAll([
+        'uid', 'name', 'description', 'supplyVoltage', 'components', 'wires', 'createdAt', 'updatedAt'
+      ]) && data.keys().hasOnly([
+        'uid', 'name', 'description', 'supplyVoltage', 'components', 'wires', 'createdAt', 'updatedAt'
+      ]) &&
+      data.uid is string && data.uid == request.auth.uid && data.uid == userId &&
+      data.name is string && data.name.size() >= 1 && data.name.size() <= 100 &&
+      data.description is string && data.description.size() <= 400 &&
+      data.supplyVoltage is number && data.supplyVoltage >= 0 && data.supplyVoltage <= 48 &&
+      data.components is list && data.components.size() <= 60 &&
+      (data.components.size() == 0 || data.components[0] is map) &&
+      data.wires is list && data.wires.size() <= 120 &&
+      (data.wires.size() == 0 || data.wires[0] is map) &&
+      data.createdAt is timestamp &&
+      data.updatedAt is timestamp;
+    }
+
+    function isValidActivityDay(data, userId, dateKey) {
+      return data.keys().hasAll(['uid', 'dateKey', 'minutes', 'actionsCount', 'updatedAt']) &&
+        data.keys().hasOnly(['uid', 'dateKey', 'minutes', 'actionsCount', 'updatedAt']) &&
+        data.uid is string && data.uid == request.auth.uid && data.uid == userId &&
+        data.dateKey is string && data.dateKey == dateKey &&
+        data.dateKey.matches('^[0-9]{4}-[0-9]{2}-[0-9]{2}$') &&
+        data.minutes is number && data.minutes >= 0 && data.minutes <= 1440 &&
+        data.actionsCount is number && data.actionsCount >= 0 && data.actionsCount <= 5000 &&
+        data.updatedAt is timestamp;
+    }
+
+    match /users/{userId} {
+      allow get: if isValidId(userId) && isOwner(userId);
+      allow create: if isValidId(userId) && isVerified() && isOwner(userId) &&
+        isValidUserProfile(incoming(), userId) &&
+        incoming().joinedAt == request.time &&
+        incoming().updatedAt == request.time;
+      allow update: if isValidId(userId) && isVerified() && isOwner(userId) &&
+        isValidUserProfile(incoming(), userId) &&
+        incoming().uid == existing().uid &&
+        incoming().joinedAt == existing().joinedAt &&
+        incoming().updatedAt == request.time &&
+        incoming().diff(existing()).affectedKeys().hasOnly([
+          'displayName', 'photoURL', 'level', 'dailyGoalMinutes', 'totalLearningMinutes',
+          'currentStreak', 'longestStreak', 'lastActiveDate', 'enrolledPathIds',
+          'completedLessonIds', 'completedExperimentIds', 'startedProjectIds',
+          'completedProjectIds', 'unlockedBadgeIds', 'recentTopicIds', 'updatedAt'
+        ]);
+      allow delete: if false;
+
+      match /private/{docId} {
+        allow get: if isValidId(userId) && docId == 'info' && isOwner(userId);
+        allow create: if isValidId(userId) && docId == 'info' && isVerified() && isOwner(userId) &&
+          isValidPrivateInfo(incoming(), userId) && incoming().updatedAt == request.time;
+        allow update: if isValidId(userId) && docId == 'info' && isVerified() && isOwner(userId) &&
+          isValidPrivateInfo(incoming(), userId) &&
+          incoming().uid == existing().uid &&
+          incoming().updatedAt == request.time &&
+          incoming().diff(existing()).affectedKeys().hasOnly(['email', 'updatedAt']);
+        allow delete: if false;
+      }
+
+      match /bookmarks/{bookmarkId} {
+        allow get: if isValidId(userId) && isValidId(bookmarkId) && isOwner(userId);
+        allow list: if isValidId(userId) && isOwner(userId) && existing().uid == request.auth.uid;
+        allow create: if isValidId(userId) && isValidId(bookmarkId) && isVerified() && isOwner(userId) &&
+          isValidBookmark(incoming(), userId) && incoming().createdAt == request.time;
+        allow update: if false;
+        allow delete: if isValidId(userId) && isValidId(bookmarkId) && isVerified() && isOwner(userId) &&
+          existing().uid == request.auth.uid;
+      }
+
+      match /notes/{noteId} {
+        allow get: if isValidId(userId) && isValidId(noteId) && isOwner(userId);
+        allow list: if isValidId(userId) && isOwner(userId) && existing().uid == request.auth.uid;
+        allow create: if isValidId(userId) && isValidId(noteId) && isVerified() && isOwner(userId) &&
+          isValidNote(incoming(), userId) &&
+          incoming().createdAt == request.time &&
+          incoming().updatedAt == request.time;
+        allow update: if isValidId(userId) && isValidId(noteId) && isVerified() && isOwner(userId) &&
+          isValidNote(incoming(), userId) &&
+          incoming().uid == existing().uid &&
+          incoming().topicId == existing().topicId &&
+          incoming().createdAt == existing().createdAt &&
+          incoming().updatedAt == request.time &&
+          incoming().diff(existing()).affectedKeys().hasOnly(['topicTitle', 'content', 'updatedAt']);
+        allow delete: if isValidId(userId) && isValidId(noteId) && isVerified() && isOwner(userId) &&
+          existing().uid == request.auth.uid;
+      }
+
+      match /quizAttempts/{attemptId} {
+        allow get: if isValidId(userId) && isValidId(attemptId) && isOwner(userId);
+        allow list: if isValidId(userId) && isOwner(userId) && existing().uid == request.auth.uid;
+        allow create: if isValidId(userId) && isValidId(attemptId) && isVerified() && isOwner(userId) &&
+          isValidQuizAttempt(incoming(), userId) && incoming().createdAt == request.time;
+        allow update, delete: if false;
+      }
+
+      match /savedCircuits/{circuitId} {
+        allow get: if isValidId(userId) && isValidId(circuitId) && isOwner(userId);
+        allow list: if isValidId(userId) && isOwner(userId) && existing().uid == request.auth.uid;
+        allow create: if isValidId(userId) && isValidId(circuitId) && isVerified() && isOwner(userId) &&
+          isValidSavedCircuit(incoming(), userId) &&
+          incoming().createdAt == request.time &&
+          incoming().updatedAt == request.time;
+        allow update: if isValidId(userId) && isValidId(circuitId) && isVerified() && isOwner(userId) &&
+          isValidSavedCircuit(incoming(), userId) &&
+          incoming().uid == existing().uid &&
+          incoming().createdAt == existing().createdAt &&
+          incoming().updatedAt == request.time &&
+          incoming().diff(existing()).affectedKeys().hasOnly([
+            'name', 'description', 'supplyVoltage', 'components', 'wires', 'updatedAt'
+          ]);
+        allow delete: if isValidId(userId) && isValidId(circuitId) && isVerified() && isOwner(userId) &&
+          existing().uid == request.auth.uid;
+      }
+
+      match /activityDays/{dateKey} {
+        allow get: if isValidId(userId) && isValidId(dateKey) && isOwner(userId);
+        allow list: if isValidId(userId) && isOwner(userId) && existing().uid == request.auth.uid;
+        allow create: if isValidId(userId) && isValidId(dateKey) && isVerified() && isOwner(userId) &&
+          isValidActivityDay(incoming(), userId, dateKey) && incoming().updatedAt == request.time;
+        allow update: if isValidId(userId) && isValidId(dateKey) && isVerified() && isOwner(userId) &&
+          isValidActivityDay(incoming(), userId, dateKey) &&
+          incoming().uid == existing().uid &&
+          incoming().dateKey == existing().dateKey &&
+          incoming().updatedAt == request.time &&
+          incoming().diff(existing()).affectedKeys().hasOnly(['minutes', 'actionsCount', 'updatedAt']);
+        allow delete: if false;
+      }
+    }
+  }
+}

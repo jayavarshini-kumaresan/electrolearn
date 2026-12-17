@@ -1,0 +1,6 @@
+{
+  "name": "ElectoLearn",
+  "description": "Interactive Electrical and Electronics Engineering learning platform with concept animations, component explorer, circuit theorems, quizzes, and virtual breadboard simulator.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

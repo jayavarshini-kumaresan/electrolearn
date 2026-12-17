@@ -1,0 +1,2138 @@
+# MASTER WEBSITE DEVELOPMENT PROMPT — ELECTOLEARN
+
+Act as a senior full-stack developer, UI/UX designer, educational technology architect, and electrical and electronics engineering specialist.
+
+I want you to design and develop a complete, modern, interactive, responsive educational web platform named **ElectoLearn**.
+
+ElectoLearn is a dedicated learning platform for Electrical and Electronics Engineering students. Its purpose is to help students understand electrical and electronics concepts from the absolute basics to advanced levels through simple explanations, interactive animations, practical examples, simulations, quizzes, and projects.
+
+This should NOT be a static informational website. Build it as a functional learning platform with meaningful interactions, working navigation, reusable components, and a scalable architecture.
+
+I will provide the complete list of topics and learning content separately later. For now, build the website architecture and all the features described below. Keep the content system ready for adding more topics without redesigning the website.
+
+---
+
+# 1. WEBSITE IDENTITY AND DESIGN
+
+**Platform Name:** ElectoLearn
+
+**Tagline:** Understand. Experiment. Innovate.
+
+**Purpose:** Making Electrical and Electronics Engineering easier to understand through interactive learning.
+
+### Visual Design
+
+Create a premium, modern, professional educational technology website.
+
+Use the uploaded aurora images as visual inspiration for the website's atmosphere and visual effects.
+
+Design direction:
+- Deep navy and midnight blue backgrounds.
+- White and soft grey surfaces for reading areas.
+- Electric blue, cyan, turquoise, and subtle purple accents.
+- Aurora-inspired gradients and glowing effects.
+- Clean typography with excellent readability.
+- Smooth transitions and subtle animations.
+- Professional engineering-themed illustrations.
+- Modern cards with rounded corners and subtle shadows.
+- Consistent icons and spacing.
+
+Avoid making the website look childish, overly colourful, or like a generic school website.
+
+The interface should feel like a combination of a professional engineering learning portal and a modern interactive technology platform.
+
+### Responsive Design
+
+The website must work properly on:
+- Desktop computers.
+- Laptops.
+- Tablets.
+- Mobile phones.
+
+Create a responsive navigation system and make sure interactive features are usable on touchscreens as well as with a mouse.
+
+---
+
+# 2. MAIN NAVIGATION ARCHITECTURE
+
+Create the following main navigation menu in this exact order:
+
+1. Home
+2. Learn
+3. Explore
+4. Components
+5. Laws and Theorems
+6. Practice
+7. Virtual Lab
+8. My Learning
+
+Each navigation item must open its own properly designed page.
+
+Use a consistent navigation bar across the website. Clearly highlight the currently active section.
+
+Include the ElectoLearn logo and a search icon or search bar in the header. Provide profile/login access where appropriate.
+
+---
+
+# 3. HOME PAGE
+
+Create an attractive homepage that immediately communicates what ElectoLearn offers.
+
+### Hero Section
+
+Include:
+- ElectoLearn logo and tagline.
+- A strong headline such as "Explore Electrical Engineering Beyond Textbooks."
+- A short description of the platform.
+- A prominent "Start Learning" button.
+- A "Explore Components" button.
+- An interactive electrical/electronics-themed visual.
+
+Use a subtle aurora-inspired animated background based on the uploaded visual references.
+
+### Global Search Bar
+
+Place a prominent search bar on the homepage.
+
+Students should be able to search for concepts such as:
+- What is a capacitor?
+- How does a transistor work?
+- What is Ohm's Law?
+- Difference between AC and DC.
+- What is Thevenin's theorem?
+
+When a student types a search query, show a live animated search experience with relevant suggestions.
+
+For example, when the student searches for "Capacitor", display related results such as:
+- Capacitor introduction.
+- Working principle.
+- Types of capacitors.
+- Capacitor symbols.
+- Capacitor charging and discharging.
+- Applications.
+- Related formulas.
+- Practice questions.
+
+Clicking a result should open its corresponding learning page.
+
+### Other Homepage Sections
+
+Include:
+- Continue Learning.
+- Popular Learning Categories.
+- Explore Components.
+- Laws and Theorems Highlights.
+- Featured Virtual Lab Experiments.
+- Daily Concept.
+- Popular Projects.
+- Practice Your Knowledge.
+- Learning Progress Preview.
+- Footer with useful links.
+
+---
+
+# 4. LEARN — STRUCTURED LEARNING
+
+Create a dedicated Learn section containing organised learning paths and structured courses.
+
+Students should be able to learn concepts in a logical sequence, starting from beginner level.
+
+### Features
+
+- Learning paths organised by subject.
+- Beginner, intermediate, and advanced difficulty levels.
+- Course overview and lesson lists.
+- Individual lesson pages.
+- Previous and next lesson navigation.
+- Lesson completion tracking.
+- Progress percentage.
+- Topic-wise quizzes.
+- Related concepts.
+- Recommended next lessons.
+- Save/bookmark lesson option.
+
+Every lesson should support:
+1. Simple introduction.
+2. Clear definition.
+3. Detailed explanation in easy English.
+4. Relevant diagram or illustration.
+5. Concept-specific animation.
+6. Important formulas, units, and symbols where applicable.
+7. Real-world examples.
+8. Practical applications.
+9. Common beginner doubts.
+10. Short knowledge-check quiz.
+
+### Important Animation Requirement
+
+Every learning concept should have an animation that actually explains that particular concept.
+
+Examples:
+- Current: animated movement of charge through a circuit.
+- Voltage: an animation explaining potential difference.
+- Capacitor: charging and discharging animation.
+- Inductor: animation showing magnetic field formation.
+- Diode: animation showing current flow and blocking direction.
+- Transistor: animation showing switching and amplification.
+
+Do not use the same generic animation for every lesson.
+
+Animations should be educational, accurate, interactive where useful, and connected to the explanation.
+
+---
+
+# 5. EXPLORE — SEARCHABLE ELECTRICAL KNOWLEDGE LIBRARY
+
+Create a dedicated Explore section that acts as a searchable electrical and electronics knowledge library.
+
+Students should be able to search for any concept and quickly find all relevant learning resources.
+
+Organise the knowledge library into these major categories:
+
+1. Electrical Quantities
+2. Electrical Fundamentals
+3. Electrical Components
+4. Electrical Laws
+5. Network Theorems
+6. Circuit Analysis
+7. Semiconductor Devices
+8. Amplifiers
+9. Digital Electronics
+10. Electrical Machines
+11. Power Electronics
+12. Electrical Measurements
+13. Electrical Safety
+14. Formulas and Equations
+
+Each category should have its own page with topic cards.
+
+### Advanced Search Behaviour
+
+The search feature should:
+- Support live search suggestions.
+- Search by topic name.
+- Search by related keywords.
+- Display related concepts.
+- Display relevant formulas.
+- Display matching components.
+- Display related laws and theorems.
+- Display relevant lessons and practice questions.
+
+For example, searching for "Transistor" should show its component page, related semiconductor concepts, transistor switching lessons, amplifier lessons, circuit examples, and practice questions.
+
+Make the search system reusable so that I can add thousands of topics later without changing its design.
+
+---
+
+# 6. COMPONENTS — INTERACTIVE COMPONENT EXPLORER
+
+This is one of the most important sections of ElectoLearn.
+
+Create a dedicated Components Explorer where students can explore electrical and electronic components individually.
+
+Organise components into categories with search, filters, and individual component pages.
+
+Every component must have a detailed, consistent learning page.
+
+### Component Page Structure
+
+Use the following structure for EVERY component.
+
+**1. Introduction**
+- What is this component?
+- Why is it used?
+- What is its purpose?
+- Where can it be found in real life?
+- What problem does it solve?
+
+**2. Physical Identification**
+- Real photograph of the component.
+- Clear component animation or 3D-style visual where appropriate.
+- Different physical packages and types.
+- Pin identification.
+- Component symbols.
+- Terminal identification.
+
+**3. Internal Construction**
+- Internal structure and construction.
+- Relevant material or layers.
+- Animated internal structure.
+- Clear labels for important parts.
+- Interactive views where useful.
+
+For example, a transistor page should demonstrate NPN and PNP structures with clearly labelled semiconductor layers.
+
+**4. Working Principle**
+- Explain how the component works.
+- Show the movement of current or charge where applicable.
+- Explain its operation step by step.
+- Provide an accurate working animation.
+- Show what happens when input conditions change.
+
+For a transistor, demonstrate:
+- Current flow.
+- Switching operation.
+- Amplification operation.
+
+**5. Characteristics**
+- Important characteristics.
+- Input and output characteristics where relevant.
+- Graphs.
+- Operating regions where applicable.
+- Important parameters.
+
+For a transistor, show its operating regions and relevant input/output characteristic curves.
+
+**6. Practical Applications**
+- LED switching.
+- Motor control.
+- Amplifier circuits.
+- Power supply circuits.
+- Other real-world applications relevant to the component.
+
+**7. Testing**
+- How to test the component.
+- Multimeter testing procedure where applicable.
+- Expected readings.
+- How to identify a faulty component.
+- Common testing mistakes.
+
+**8. Practice**
+- Component identification quiz.
+- MCQs.
+- Pin identification questions.
+- Circuit-based problems.
+- Find-the-error challenges.
+- Application-based questions.
+
+### Component Animation Requirements
+
+Every component page must have a component-specific animation.
+
+Examples:
+- Resistor: current and voltage behaviour.
+- Capacitor: charging and discharging.
+- Inductor: magnetic field formation.
+- Diode: forward and reverse bias.
+- Transistor: NPN/PNP operation, switching and amplification.
+- LED: electron-hole recombination and light emission.
+
+Animations must explain the actual working principle, not simply rotate or decorate the component.
+
+---
+
+# 7. LAWS AND THEOREMS — DEDICATED REFERENCE SECTION
+
+Create a separate Laws and Theorems section.
+
+IMPORTANT: Do not mix laws and theorems into the Components Explorer. This must be an independent reference library.
+
+Divide it into these categories:
+
+1. Electrical Laws
+2. Magnetic Laws
+3. Semiconductor Laws
+4. Network Theorems
+5. Network Principles
+
+Each law or theorem must have its own dedicated page.
+
+For example:
+- Thevenin's Theorem must have a separate page.
+- Norton's Theorem must have a separate page.
+- Superposition Theorem must have a separate page.
+- Ohm's Law must have a separate page.
+
+### Individual Law/Theorem Page Structure
+
+Every page must contain:
+
+1. Statement.
+2. Simple explanation in beginner-friendly English.
+3. Mathematical formula.
+4. Meaning of every symbol in the formula.
+5. Circuit diagram.
+6. Conditions for application.
+7. Step-by-step derivation wherever relevant.
+8. Solved numerical example.
+9. Real-world application.
+10. Common mistakes made by beginners.
+11. Practice questions.
+
+### Interactive Theorem Demonstrations
+
+Wherever possible, include interactive circuit demonstrations.
+
+Example: Thevenin's Theorem.
+
+Create an interactive circuit where students can:
+- View the original circuit.
+- Change load resistance.
+- Observe the effect on load current and voltage.
+- Understand the equivalent Thevenin circuit.
+- Compare the original and equivalent circuit.
+- Switch between the two circuit views.
+- Observe calculated values and animated changes.
+
+The animation and calculations must respond to the student's input.
+
+Do not create a decorative circuit animation that does not respond to user actions.
+
+---
+
+# 8. PRACTICE — TEST YOUR KNOWLEDGE
+
+Create an interactive Practice section to evaluate students' understanding.
+
+Include these practice modes:
+
+1. Topic-wise MCQs.
+2. Numerical Problems.
+3. Identify the Component.
+4. Find the Mistake.
+5. Formula Challenges.
+6. Mixed Tests.
+7. Semester Preparation.
+
+### Quiz Features
+
+- Multiple-choice questions.
+- Four answer options where suitable.
+- Submit answer functionality.
+- Immediate feedback.
+- Correct answer explanation.
+- Score calculation.
+- Accuracy percentage.
+- Attempt history.
+- Difficulty selection.
+- Topic selection.
+- Retry incorrect questions.
+- Progress tracking.
+
+### Additional Practice Features
+
+Create:
+- Timed quizzes.
+- Daily challenges.
+- Random question mode.
+- Topic-wise question banks.
+- Beginner to advanced levels.
+- Achievement badges.
+- Quiz result summaries.
+
+The questions and answers should be stored in a reusable content structure so that additional question banks can be added later.
+
+---
+
+# 9. VIRTUAL LAB — INTERACTIVE BREADBOARD SIMULATOR
+
+This is one of the most important and technically significant features of ElectoLearn.
+
+Create a Virtual Lab where students can experiment with electrical and electronic circuits using a realistic, interactive breadboard.
+
+The experience should resemble a real electronics breadboard laboratory.
+
+### Breadboard Interface
+
+Create a realistic breadboard with:
+- Power rails.
+- Terminal strips.
+- Connected internal rows.
+- Clearly visible holes.
+- Component placement.
+- Wire connections.
+
+### Component Library
+
+Provide a draggable component library containing:
+
+- LEDs.
+- Resistors.
+- Capacitors.
+- Inductors.
+- Diodes.
+- Transistors.
+- Push buttons.
+- Slide switches.
+- Potentiometers.
+- DC motors.
+- Vibration motors.
+- Batteries.
+- DC power supplies.
+- Connecting wires.
+- Other commonly used electronic components.
+
+Students should be able to drag components from the component panel and place them onto the breadboard.
+
+### Student Interactions
+
+Allow students to:
+- Drag and drop components.
+- Rotate components.
+- Remove components.
+- Connect wires between breadboard holes.
+- Change resistor values.
+- Adjust potentiometer values.
+- Change supply voltage.
+- Switch components ON and OFF.
+- Build circuits independently.
+- Reset the circuit.
+- Save their circuits where possible.
+
+### Simulation Behaviour
+
+The simulator must respond to the student's circuit connections.
+
+For example:
+- Build an LED circuit and observe whether the LED lights up.
+- Change resistance and observe the effect on current and brightness.
+- Change supply voltage and observe the circuit response.
+- Build a capacitor charging and discharging circuit.
+- Use a transistor as a switch.
+- Connect a DC motor and observe its behaviour.
+
+Display useful circuit measurements such as:
+- Voltage.
+- Current.
+- Resistance.
+- Component states.
+- Relevant simulation values.
+
+### Important Technical Requirement
+
+Do not build a fake breadboard where students can only move components visually.
+
+Implement actual connection logic and circuit behaviour.
+
+Use a suitable circuit simulation approach or a reliable simplified circuit solver for the supported components. Make the simulator modular so that more components and circuit behaviours can be added later.
+
+Where a simplified simulation is used, clearly indicate its supported capabilities and limitations. Do not claim to support advanced SPICE-level simulation unless it is genuinely implemented.
+
+### Virtual Lab Additional Features
+
+Include:
+- Guided experiments.
+- Free experimentation mode.
+- Circuit challenges.
+- Sample circuits.
+- Step-by-step lab instructions.
+- Circuit saving and loading.
+- Reset and undo options.
+- Experiment completion tracking.
+
+---
+
+# 10. PROJECTS — LEARN BY BUILDING
+
+Include a dedicated Projects area accessible through the Learn and Practice experiences.
+
+Students should be able to explore practical electrical and electronics projects.
+
+Each project page should contain:
+- Project title.
+- Project introduction.
+- Difficulty level.
+- Components required.
+- Circuit diagram.
+- Working principle.
+- Step-by-step building instructions.
+- Expected output.
+- Applications.
+- Common mistakes.
+- Optional extension challenges.
+
+Organise projects into beginner, intermediate, and advanced levels.
+
+Allow students to mark projects as started and completed, and track their progress.
+
+---
+
+# 11. MY LEARNING — STUDENT DASHBOARD
+
+Create a personalised student dashboard.
+
+The dashboard should make students feel motivated to continue learning.
+
+### Student Profile
+
+Display:
+- Student name.
+- Profile image or avatar.
+- Current learning paths.
+- Learning level.
+- Date of joining.
+
+### Learning Overview
+
+Display:
+- Total lessons completed.
+- Total topics explored.
+- Current learning progress.
+- Enrolled learning paths.
+- Total learning hours.
+- Completed projects.
+- Quiz scores.
+- Overall accuracy.
+
+### Learning Calendar
+
+Create a visual learning calendar showing:
+- Date the student started learning.
+- Days on which learning activity was completed.
+- Daily learning activity.
+- Number of active learning days.
+- Monthly learning history.
+
+Use a calendar or GitHub-style activity heatmap.
+
+### Streak Maintenance
+
+Include:
+- Current learning streak.
+- Longest learning streak.
+- Daily learning goal.
+- Streak continuation indicator.
+- Motivational messages.
+- Achievement badges.
+
+Streaks should be calculated from actual recorded learning activity, not simply from opening the website.
+
+### My Learning Sections
+
+Include the following:
+
+1. Enrolled Learning Paths.
+2. Completed Lessons.
+3. Current Learning Progress.
+4. Saved Concepts.
+5. Bookmarked Concepts.
+6. Quiz Scores.
+7. Weak Topics.
+8. Recently Viewed Lessons.
+9. Personal Notes.
+10. Recommended Next Lessons.
+11. Learning Hours.
+12. Completed Projects.
+
+Allow students to save concepts, bookmark lessons, and write personal notes.
+
+### Progress Tracking
+
+Track progress automatically when students complete lessons, quizzes, and projects.
+
+Use progress bars, charts, calendars, and achievement indicators.
+
+Persist progress across sessions and devices when a student is logged in.
+
+---
+
+# 12. GLOBAL CURSOR AND SEARCH INTERACTION
+
+Create a beautiful custom cursor experience for desktop users.
+
+When the cursor moves over interactive elements, provide subtle visual feedback.
+
+When the student clicks the search bar:
+- Expand the search interface smoothly.
+- Display a glowing search animation.
+- Show relevant search suggestions.
+- Animate the appearance of matching results.
+- Allow the student to open a result directly.
+
+Example:
+
+A student searches for "What is a capacitor?"
+
+The search experience should display:
+- Capacitor introduction.
+- Definition.
+- Working principle.
+- Types.
+- Construction.
+- Charging and discharging.
+- Applications.
+- Related formulas.
+- Related components.
+- Practice questions.
+
+Use a smooth search-results panel or dropdown with clear categories.
+
+The cursor effect must never block normal clicking, text selection, keyboard navigation, or mobile interactions.
+
+Keep animations smooth and lightweight.
+
+---
+
+# 13. LOGIN AND STUDENT ACCOUNTS
+
+Include a proper student authentication experience.
+
+Provide:
+- Sign up.
+- Login.
+- Logout.
+- Student profile.
+- Password recovery.
+
+Allow students to explore publicly available lessons without creating an account.
+
+Require login only for features that need personal data storage, such as:
+- Saving progress.
+- Maintaining streaks.
+- Bookmarks.
+- Personal notes.
+- Saved circuits.
+- Quiz history.
+- Project completion records.
+
+Use a secure authentication and database architecture.
+
+---
+
+# 14. TECHNICAL ARCHITECTURE
+
+Build the website using a modern, scalable frontend and backend architecture.
+
+Choose suitable technologies supported by the Google AI Studio development environment.
+
+Requirements:
+- Reusable UI components.
+- Modular page architecture.
+- Structured topic database.
+- Reusable lesson templates.
+- Searchable content system.
+- Reusable component-page templates.
+- Reusable law/theorem-page templates.
+- Persistent student progress.
+- Authentication.
+- Responsive layouts.
+- Clean code organisation.
+
+Keep learning content separate from the user interface.
+
+The platform must allow me to add new topics, components, laws, theorems, questions, animations, and projects without rebuilding the entire website.
+
+Do not hardcode the entire learning library into a single page.
+
+Create a structure that can eventually support a very large electrical and electronics knowledge library.
+
+If a backend service or database requires configuration, clearly identify what needs to be connected. Do not pretend that authentication or cloud storage is working if it has not been configured.
+
+---
+
+# 15. IMPORTANT DEVELOPMENT RULES
+
+Follow these rules throughout development:
+
+1. Build all eight navigation sections.
+2. Every major navigation item must open a working page.
+3. All visible buttons must perform their intended actions.
+4. Search must return relevant results from the available content.
+5. Learning progress must update based on actual completed activities.
+6. Quizzes must calculate scores correctly.
+7. Animations must explain the specific engineering concept.
+8. Circuit simulations must respond to actual user inputs.
+9. The Virtual Lab must have working component placement and connection logic.
+10. Keep the website modular and easy to expand.
+11. Use simple, student-friendly language throughout the learning experience.
+12. Avoid unnecessary technical complexity in the student interface.
+13. Do not fill the website with random placeholder content presented as verified engineering information.
+14. Do not use non-functional buttons or decorative-only features as if they were complete.
+15. Ensure that the website works properly on both desktop and mobile devices.
+
+If a complex feature cannot be completed fully in one development pass, implement a working first version and clearly identify what remains to be developed.
+
+---
+
+# 16. DEVELOPMENT APPROACH
+
+Develop the website in a structured manner.
+
+**Phase 1 — Website Foundation**
+- Homepage.
+- Navigation.
+- Overall visual design.
+- Responsive layouts.
+- Search interface.
+- Main page architecture.
+
+**Phase 2 — Learning Platform**
+- Learn section.
+- Explore knowledge library.
+- Component Explorer.
+- Laws and Theorems reference section.
+- Reusable learning page templates.
+
+**Phase 3 — Interactive Learning**
+- Concept animations.
+- Component animations.
+- Interactive theorem demonstrations.
+- Practice and quizzes.
+- Projects.
+
+**Phase 4 — Virtual Lab**
+- Interactive breadboard.
+- Component library.
+- Drag-and-drop placement.
+- Wire connections.
+- Circuit simulation.
+- Guided experiments.
+
+**Phase 5 — Student Dashboard**
+- Login and profile.
+- Learning progress.
+- Calendar.
+- Streak system.
+- Bookmarks.
+- Notes.
+- Quiz history.
+- Project tracking.
+
+Start by establishing the complete website structure and the overall design system. Then implement the features systematically while maintaining consistency across all pages.
+
+The final result should feel like a complete, professional, interactive Electrical and Electronics Engineering learning ecosystem.
+
+**Remember: ElectoLearn should not just tell students what a component or concept is. It should help them SEE how it works, UNDERSTAND why it works, EXPERIMENT with it, and APPLY what they have learned.**
+
+PART 1 – Electrical quantities and basic fundamentals
+Foundation – Start here
+These are the first concepts every electrical student should understand.
+1. Basic electrical quantities
+No.	Quantity	Symbol	SI unit
+1	Electric charge	Q	Coulomb (C)
+2	Electric current	I	Ampere (A)
+3	Voltage / Potential difference	V	Volt (V)
+4	Electromotive force	E	Volt (V)
+5	Resistance	R	Ohm (Ω)
+6	Conductance	G	Siemens (S)
+7	Resistivity	ρ	Ω·m
+8	Conductivity	σ	S/m
+9	Power	P	Watt (W)
+10	Energy	W or E	Joule (J)
+11	Capacitance	C	Farad (F)
+12	Inductance	L	Henry (H)
+13	Magnetic flux	Φ	Weber (Wb)
+14	Magnetic flux density	B	Tesla (T)
+15	Magnetic field intensity	H	A/m
+16	Frequency	f	Hertz (Hz)
+17	Time period	T	Second (s)
+18	Angular frequency	ω	rad/s
+19	Electric field intensity	E	V/m
+20	Current density	J	A/m²
+21	Permittivity	ε	F/m
+22	Permeability	μ	H/m
+23	Impedance	Z	Ohm (Ω)
+24	Reactance	X	Ohm (Ω)
+25	Admittance	Y	Siemens (S)
+26	Susceptance	B	Siemens (S)
+27	Reluctance	ℜ	A-turn/Wb
+28	Magnetomotive force	MMF	Ampere-turn
+29	Electric potential	V	Volt (V)
+30	Phase angle	φ	Degree / radian
+2. Basic electrical concepts
+These should be separate lessons in your platform.
+1. What is electricity?
+2. What is an electric charge?
+3. Positive and negative charges
+4. What is an electron?
+5. What is a proton?
+6. What is a neutron?
+7. Atomic structure
+8. Free electrons
+9. Electron movement
+10. Conventional current flow
+11. Electron current flow
+12. Drift velocity
+13. Electric field
+14. Electric potential
+15. Potential difference
+16. What is an electrical circuit?
+17. Open circuit
+18. Closed circuit
+19. Short circuit
+20. Electric path and current flow
+21. Active and passive elements
+22. Linear and nonlinear elements
+23. Bilateral and unilateral elements
+24. Lumped and distributed elements
+25. Independent and dependent sources
+26. Ideal and practical sources
+27. Voltage source
+28. Current source
+29. Ground and reference node
+30. Electrical polarity
+3. Types of electrical supply
+1. Direct Current (DC)
+2. Alternating Current (AC)
+3. Pure DC
+4. Pulsating DC
+5. Single-phase AC
+6. Three-phase AC
+7. Sinusoidal waveform
+8. Square waveform
+9. Triangular waveform
+10. Sawtooth waveform
+11. Positive and negative half cycles
+12. Peak value
+13. Peak-to-peak value
+14. Average value
+15. RMS value
+16. Instantaneous value
+17. Frequency
+18. Time period
+19. Phase
+20. Phase difference
+21. Leading and lagging quantities
+22. In-phase and out-of-phase waveforms
+PART 2 – Electrical components
+This should be one of the biggest sections of your platform.
+
+I recommend dividing components into categories so students can understand their purpose before learning their internal working.
+4. Passive electrical components
+Circuit fundamentals
+
+
+A. Resistors
+1. Fixed resistor
+2. Carbon composition resistor
+3. Carbon film resistor
+4. Metal film resistor
+5. Metal oxide resistor
+6. Wire-wound resistor
+7. Thick film resistor
+8. Thin film resistor
+9. SMD resistor
+10. Variable resistor
+11. Potentiometer
+12. Rheostat
+13. Preset resistor / Trimmer
+14. Thermistor (NTC and PTC)
+15. Light Dependent Resistor (LDR)
+16. Varistor (MOV)
+17. Shunt resistor
+18. Fusible resistor
+19. Current-sense resistor
+
+
+
+
+B. Capacitors
+1. Ceramic capacitor
+2. Electrolytic capacitor
+3. Aluminium electrolytic capacitor
+4. Tantalum capacitor
+5. Film capacitor
+6. Polyester capacitor
+7. Polypropylene capacitor
+8. Mica capacitor
+9. Paper capacitor
+10. Glass capacitor
+11. Supercapacitor
+12. Variable capacitor
+13. Trimmer capacitor
+14. Safety capacitor (X and Y types)
+
+
+
+
+C. Inductors
+1. Air-core inductor
+2. Iron-core inductor
+3. Ferrite-core inductor
+4. Laminated-core inductor
+5. Toroidal inductor
+6. Variable inductor
+7. RF inductor
+8. Power inductor
+9. Choke
+10. Common-mode choke
+11. Differential-mode choke
+
+
+
+5. Semiconductor components
+Electronic devices
+
+
+
+
+6
+
+
+
+
+
+
+A. Diodes
+1. PN junction diode
+2. Zener diode
+3. Schottky diode
+4. Light Emitting Diode (LED)
+5. Photodiode
+6. Laser diode
+7. Tunnel diode
+8. Varactor diode
+9. PIN diode
+10. Avalanche diode
+11. TVS diode
+12. Bridge rectifier
+13. Fast recovery diode
+14. Switching diode
+15. Gunn diode
+B. Transistors
+
+Bipolar Junction Transistors (BJT)
+1. NPN transistor
+2. PNP transistor
+3. Power BJT
+4. Darlington transistor
+Field Effect Transistors (FET)
+5. JFET
+6. N-channel JFET
+7. P-channel JFET
+8. MOSFET
+9. Enhancement MOSFET
+10. Depletion MOSFET
+11. N-channel MOSFET
+12. P-channel MOSFET
+13. Power MOSFET
+14. Dual-gate MOSFET
+
+Other transistor types
+15. IGBT
+16. UJT
+17. Phototransistor
+18. HEMT
+19. HBT
+
+C. Thyristor family and power semiconductor devices
+1. SCR
+2. TRIAC
+3. DIAC
+4. GTO
+5. SCS
+6. LASCR
+7. MCT
+8. IGCT
+9. Power diode
+10. Power MOSFET
+11. IGBT module
+D. Integrated circuits (ICs)
+1. Analog ICs
+2. Digital ICs
+3. Linear ICs
+4. Operational amplifier ICs
+5. Timer IC (555)
+6. Voltage regulator ICs
+7. Logic gate ICs
+8. Microprocessor ICs
+9. Microcontroller ICs
+10. ADC ICs
+11. DAC ICs
+12. Comparator ICs
+13. PLL ICs
+14. Motor driver ICs
+15. Power management ICs
+6. Electromechanical and switching components
+
+
+
+
+6
+
+
+
+
+
+
+1. SPST switch
+2. SPDT switch
+3. DPST switch
+4. DPDT switch
+5. Push-button switch
+6. Toggle switch
+7. Rocker switch
+8. Rotary switch
+9. Limit switch
+10. Micro switch
+11. Reed switch
+12. Relay
+13. Electromagnetic relay
+14. Solid-state relay
+15. Latching relay
+16. Thermal relay
+17. Contactor
+18. Fuse
+19. HRC fuse
+20. Cartridge fuse
+21. MCB
+22. MCCB
+23. RCCB
+24. RCBO
+25. ELCB
+26. Isolator
+27. Circuit breaker
+28. Thermal overload relay
+29. Magnetic starter
+30. Solenoid
+7. Electromagnetic components
+
+
+
+
+7
+
+
+
+
+
+
+1. Transformer
+2. Autotransformer
+3. Current transformer (CT)
+4. Potential transformer (PT)
+5. Pulse transformer
+6. Isolation transformer
+7. Ferrite transformer
+8. Induction coil
+9. Solenoid coil
+10. Electromagnet
+11. Magnetic core
+12. Permanent magnet
+13. Electric motor
+14. Generator
+15. Alternator
+16. Loudspeaker
+17. Microphone
+8. Sensors and transducers
+1. Temperature sensor
+2. Thermocouple
+3. RTD
+4. Thermistor
+5. Pressure sensor
+6. Strain gauge
+7. Load cell
+8. LVDT
+9. RVDT
+10. Proximity sensor
+11. Inductive proximity sensor
+12. Capacitive proximity sensor
+13. Hall effect sensor
+14. Ultrasonic sensor
+15. IR sensor
+16. Photoelectric sensor
+17. Light sensor
+18. Humidity sensor
+19. Gas sensor
+20. Magnetic sensor
+21. Accelerometer
+22. Gyroscope
+23. Vibration sensor
+24. Current sensor
+25. Voltage sensor
+26. Flow sensor
+27. Level sensor
+28. Position sensor
+29. Speed sensor
+30. Encoder
+31. Resolver
+9. Other important circuit components
+1. Crystal oscillator
+2. Ceramic resonator
+3. Buzzer
+4. Piezoelectric element
+5. LED display
+6. Seven-segment display
+7. LCD
+8. OLED
+9. Connectors
+10. Terminal blocks
+11. Breadboard
+12. PCB
+13. Heat sink
+14. Cooling fan
+15. Battery
+16. Cell
+17. Battery holder
+18. DC power supply
+19. AC power supply
+20. Voltage regulator
+21. Oscillator
+22. Optocoupler
+23. Fuse holder
+24. Socket
+25. Jumper wires
+26. Test probes
+PART 3 – Electrical laws
+These laws are essential for understanding and solving electrical circuits.
+10. Fundamental electrical laws
+No.	Law	What it explains
+1	Ohm's Law	Relationship between voltage, current and resistance
+2	Kirchhoff's Current Law (KCL)	Current entering and leaving a junction
+3	Kirchhoff's Voltage Law (KVL)	Sum of voltages around a closed loop
+4	Joule's Law	Heat produced by electric current
+5	Faraday's Law of Electromagnetic Induction	Induced EMF due to changing magnetic flux
+6	Lenz's Law	Direction of induced EMF
+7	Coulomb's Law	Force between electric charges
+8	Gauss's Law	Relationship between electric flux and enclosed charge
+9	Ampere's Circuital Law	Magnetic field produced by current
+10	Biot-Savart Law	Magnetic field due to a current element
+11	Lorentz Force Law	Force acting on a moving charge in electric and magnetic fields
+12	Fleming's Left-Hand Rule	Direction of force in a motor
+13	Fleming's Right-Hand Rule	Direction of induced current in a generator
+14	Right-Hand Thumb Rule	Direction of magnetic field around a current-carrying conductor
+15	Hopkinson's Law	Magnetic circuit equivalent of Ohm's law
+16	Reciprocity Principle	Relationship between excitation and response in reciprocal networks
+17	Conservation of Charge	Electric charge cannot be created or destroyed
+18	Conservation of Energy	Energy cannot be created or destroyed
+19	Maximum Power Transfer Principle	Condition for maximum power delivered to a load
+11. Important material and semiconductor laws
+1. Temperature dependence of resistance
+2. Resistance law (dependence on length, area and material)
+3. Current density relation
+4. Drift velocity relation
+5. Conductivity and resistivity relationship
+6. Continuity equation
+7. Fick's law of diffusion
+8. Einstein relation
+9. Mass action law of semiconductors
+10. Law of junction (semiconductor junction relations)
+11. Shockley diode equation
+PART 4 – Electrical circuit theorems
+Very important for first and second year
+These are among the most important topics for circuit analysis and semester examinations.
+12. Fundamental network theorems
+No.	Theorem	Main idea
+1	Superposition Theorem	Analyse one independent source at a time in a linear circuit
+2	Thevenin's Theorem	Replace a linear two-terminal network with an equivalent voltage source and series resistance
+3	Norton's Theorem	Replace a linear two-terminal network with an equivalent current source and parallel resistance
+4	Maximum Power Transfer Theorem	Find the load condition for maximum power
+5	Reciprocity Theorem	Exchange excitation and response locations in a linear reciprocal network
+6	Millman's Theorem	Simplify multiple parallel voltage-source branches
+7	Substitution Theorem	Replace a branch with an equivalent source that preserves its terminal conditions
+8	Compensation Theorem	Analyse the effect of a change in one branch impedance
+9	Tellegen's Theorem	Algebraic sum of instantaneous powers in a network is zero
+10	Source Transformation	Convert a practical voltage source into an equivalent current source and vice versa
+13. Additional network theorems and principles
+1. Duality Principle
+2. Thévenin-Norton Equivalence
+3. Star-Delta Transformation
+4. Delta-Star Transformation
+5. Wye-Delta Transformation
+6. Delta-Wye Transformation
+7. Tellegen's Network Theorem
+8. Foster's Reactance Theorem
+9. Cauer's Network Synthesis
+10. Brune's Network Synthesis
+11. Bartlett's Bisection Theorem
+12. Bashkow's Inverse Amplifier Theorem
+For the initial version, prioritise the first ten and include the others in advanced network theory.
+PART 5 – Circuit types and network analysis
+14. Types of electrical circuits
+1. Series circuit
+2. Parallel circuit
+3. Series-parallel circuit
+4. Open circuit
+5. Closed circuit
+6. Short circuit
+7. Resistive circuit
+8. Inductive circuit
+9. Capacitive circuit
+10. RL circuit
+11. RC circuit
+12. LC circuit
+13. RLC circuit
+14. DC circuit
+15. AC circuit
+16. Single-phase circuit
+17. Three-phase circuit
+18. Balanced circuit
+19. Unbalanced circuit
+20. Linear circuit
+21. Nonlinear circuit
+22. Active circuit
+23. Passive circuit
+24. Reciprocal network
+25. Non-reciprocal network
+26. Symmetrical network
+27. Asymmetrical network
+28. Time-invariant network
+29. Time-varying network
+15. Basic network terminology
+1. Node
+2. Branch
+3. Loop
+4. Mesh
+5. Junction
+6. Path
+7. Tree
+8. Link
+9. Cut-set
+10. Subgraph
+11. Degree of a node
+12. Connected network
+13. Planar network
+14. Non-planar network
+15. Network topology
+16. Circuit analysis methods
+1. Branch current analysis
+2. Node voltage analysis
+3. Mesh current analysis
+4. Nodal analysis
+5. Loop analysis
+6. Supermesh analysis
+7. Supernode analysis
+8. Source transformation
+9. Network reduction
+10. Series-parallel reduction
+11. Matrix-based circuit analysis
+12. Gaussian elimination for circuit equations
+13. Determinant method
+14. Cramer's rule
+15. Phasor analysis
+16. Complex impedance analysis
+PART 6 – AC circuit fundamentals
+17. AC circuit quantities and concepts
+1. Alternating waveform
+2. Sinusoidal waveform
+3. Peak value
+4. RMS value
+5. Average value
+6. Instantaneous value
+7. Peak-to-peak value
+8. Frequency
+9. Time period
+10. Angular frequency
+11. Phase
+12. Phase difference
+13. Lead and lag
+14. Phasor
+15. Phasor diagram
+16. Impedance
+17. Resistance
+18. Inductive reactance
+19. Capacitive reactance
+20. Admittance
+21. Conductance
+22. Susceptance
+23. Resonance
+24. Quality factor
+25. Bandwidth
+26. Selectivity
+27. Power factor
+28. Power triangle
+18. AC power concepts
+1. Active power / Real power
+2. Reactive power
+3. Apparent power
+4. Complex power
+5. Power factor
+6. Leading power factor
+7. Lagging power factor
+8. Unity power factor
+9. Power factor improvement
+10. Power factor correction capacitor
+11. Power measurement
+12. Single-phase power
+13. Three-phase power
+19. Resonance circuits
+1. Series resonance
+2. Parallel resonance
+3. Series RLC resonance
+4. Parallel RLC resonance
+5. Resonant frequency
+6. Half-power frequency
+7. Bandwidth
+8. Quality factor
+9. Voltage magnification
+10. Current magnification
+11. Applications of resonance
+20. Transient analysis
+1. Transient response
+2. Steady-state response
+3. Initial conditions
+4. Final conditions
+5. Time constant
+6. Charging of capacitor
+7. Discharging of capacitor
+8. Growth of current in an RL circuit
+9. Decay of current in an RL circuit
+10. RC transient response
+11. RL transient response
+12. RLC transient response
+13. Natural response
+14. Forced response
+15. Complete response
+16. Underdamped response
+17. Overdamped response
+18. Critically damped response
+PART 7 – Electronic components and their working
+This section deserves special attention because knowing the component's name is not enough. Students should understand its construction, working, characteristics and applications.
+21. Semiconductor fundamentals
+1. Atomic structure of semiconductor materials
+2. Energy bands
+3. Valence band
+4. Conduction band
+5. Forbidden energy gap
+6. Conductors, insulators and semiconductors
+7. Intrinsic semiconductor
+8. Extrinsic semiconductor
+9. P-type semiconductor
+10. N-type semiconductor
+11. Doping
+12. Donor impurities
+13. Acceptor impurities
+14. Majority carriers
+15. Minority carriers
+16. Electron movement
+17. Hole movement
+18. PN junction formation
+19. Depletion region
+20. Barrier potential
+21. Forward bias
+22. Reverse bias
+23. Breakdown voltage
+24. Zener breakdown
+25. Avalanche breakdown
+26. Temperature effects on semiconductor devices
+22. Diode concepts and circuits
+1. PN junction diode construction
+2. Working of a diode
+3. Forward characteristics
+4. Reverse characteristics
+5. Diode equation
+6. Static resistance
+7. Dynamic resistance
+8. Diode as a switch
+9. Half-wave rectifier
+10. Full-wave rectifier
+11. Bridge rectifier
+12. Rectifier efficiency
+13. Ripple factor
+14. Peak inverse voltage
+15. Filter circuits
+16. Capacitor filter
+17. Inductor filter
+18. LC filter
+19. π filter
+20. Zener voltage regulator
+21. Clipper circuits
+22. Clamper circuits
+23. Voltage doubler
+24. Voltage multiplier
+25. LED operation
+26. Photodiode operation
+27. Schottky diode operation
+28. Varactor diode operation
+23. Transistor concepts and circuits
+1. Transistor construction
+2. Working principle of a transistor
+3. Emitter, base and collector
+4. NPN transistor
+5. PNP transistor
+6. Transistor current relations
+7. Common Base (CB) configuration
+8. Common Emitter (CE) configuration
+9. Common Collector (CC) configuration
+10. Input characteristics
+11. Output characteristics
+12. Current gain
+13. Voltage gain
+14. Power gain
+15. Cut-off region
+16. Active region
+17. Saturation region
+18. Transistor as a switch
+19. Transistor as an amplifier
+20. Transistor biasing
+21. Fixed bias
+22. Collector-to-base bias
+23. Voltage divider bias
+24. Thermal stability
+25. DC load line
+26. AC load line
+27. Q-point
+28. Small-signal analysis
+29. Darlington pair
+30. Transistor switching circuits
+24. FET and MOSFET concepts
+1. Introduction to FET
+2. Construction and working of JFET
+3. N-channel JFET
+4. P-channel JFET
+5. Drain characteristics
+6. Transfer characteristics
+7. Pinch-off voltage
+8. Cut-off voltage
+9. Transconductance
+10. MOSFET construction
+11. Enhancement MOSFET
+12. Depletion MOSFET
+13. N-channel MOSFET
+14. P-channel MOSFET
+15. MOSFET operating regions
+16. MOSFET as a switch
+17. MOSFET as an amplifier
+18. Threshold voltage
+19. Gate capacitance
+20. Power MOSFET
+21. IGBT working and characteristics
+22. Comparison of BJT, JFET and MOSFET
+25. Thyristor concepts
+1. PNPN structure
+2. SCR construction
+3. SCR working
+4. SCR characteristics
+5. SCR triggering methods
+6. Latching current
+7. Holding current
+8. TRIAC operation
+9. DIAC operation
+10. UJT operation
+11. GTO operation
+12. Commutation of SCR
+13. Natural commutation
+14. Forced commutation
+15. Thyristor protection
+16. Applications of thyristors
+26. Operational amplifiers and amplifiers
+hackatronic.com
+
+
+A. Operational amplifier fundamentals
+1. What is an amplifier?
+2. What is an operational amplifier?
+3. Ideal op-amp
+4. Practical op-amp
+5. Differential input
+6. Inverting input
+7. Non-inverting input
+8. Output terminal
+9. Open-loop gain
+10. Closed-loop gain
+11. Virtual ground
+12. Virtual short
+13. Input impedance
+14. Output impedance
+15. Slew rate
+16. Bandwidth
+17. Common Mode Rejection Ratio (CMRR)
+18. Power Supply Rejection Ratio (PSRR)
+19. Offset voltage
+20. Input bias current
+B. Op-amp configurations
+1. Inverting amplifier
+2. Non-inverting amplifier
+3. Voltage follower
+4. Summing amplifier
+5. Subtractor / Difference amplifier
+6. Integrator
+7. Differentiator
+8. Comparator
+9. Schmitt trigger
+10. Instrumentation amplifier
+11. Precision rectifier
+12. Active filters
+13. Log amplifier
+14. Antilog amplifier
+C. Other amplifier types
+1. Voltage amplifier
+2. Current amplifier
+3. Power amplifier
+4. Class A amplifier
+5. Class B amplifier
+6. Class AB amplifier
+7. Class C amplifier
+8. Class D amplifier
+9. RC-coupled amplifier
+10. Transformer-coupled amplifier
+11. Direct-coupled amplifier
+12. Differential amplifier
+13. Multistage amplifier
+14. Feedback amplifier
+15. Positive feedback
+16. Negative feedback
+27. Oscillators and waveform generators
+1. Oscillator fundamentals
+2. Barkhausen criterion
+3. Positive feedback in oscillators
+4. RC phase shift oscillator
+5. Wien bridge oscillator
+6. Hartley oscillator
+7. Colpitts oscillator
+8. Crystal oscillator
+9. Astable multivibrator
+10. Monostable multivibrator
+11. Bistable multivibrator
+12. 555 timer IC
+13. Square wave generator
+14. Pulse generator
+15. Triangular wave generator
+16. Sawtooth wave generator
+17. Function generator
+PART 8 – Digital electronics fundamentals
+Although this is a separate subject in many colleges, it is essential for EEE and ECE students.
+28. Number systems
+1. Decimal number system
+2. Binary number system
+3. Octal number system
+4. Hexadecimal number system
+5. Number system conversion
+6. Binary addition
+7. Binary subtraction
+8. Binary multiplication
+9. Binary division
+10. 1's complement
+11. 2's complement
+12. Signed and unsigned numbers
+13. BCD code
+14. Gray code
+15. ASCII code
+29. Logic gates
+1. AND gate
+2. OR gate
+3. NOT gate
+4. NAND gate
+5. NOR gate
+6. XOR gate
+7. XNOR gate
+8. Universal gates
+9. Truth tables
+10. Boolean expressions
+11. Boolean algebra
+12. De Morgan's theorems
+13. Logic simplification
+14. Karnaugh map (K-map)
+30. Combinational circuits
+1. Half adder
+2. Full adder
+3. Half subtractor
+4. Full subtractor
+5. Multiplexer
+6. Demultiplexer
+7. Encoder
+8. Decoder
+9. Comparator
+10. Code converter
+11. Parity generator
+12. Parity checker
+31. Sequential circuits
+1. Latch
+2. SR latch
+3. Flip-flop
+4. SR flip-flop
+5. JK flip-flop
+6. D flip-flop
+7. T flip-flop
+8. Race-around condition
+9. Master-slave flip-flop
+10. Registers
+11. Shift registers
+12. Counters
+13. Asynchronous counters
+14. Synchronous counters
+15. Ring counter
+16. Johnson counter
+17. Finite state machines
+18. Timing diagrams
+PART 9 – Electrical machines and magnetic circuits
+This will help students connect basic electrical theory with practical electrical equipment.
+32. Magnetic circuit fundamentals
+1. Magnetic field
+2. Magnetic flux
+3. Flux density
+4. Magnetic field intensity
+5. Permeability
+6. Reluctance
+7. Permeance
+8. Magnetomotive force
+9. Magnetic materials
+10. B-H curve
+11. Hysteresis
+12. Hysteresis loss
+13. Eddy current
+14. Eddy current loss
+15. Magnetic saturation
+16. Magnetic leakage
+17. Fringing effect
+18. Air gap
+19. Magnetic circuits in series
+20. Magnetic circuits in parallel
+33. Transformers
+1. Working principle
+2. Mutual induction
+3. EMF equation
+4. Transformation ratio
+5. Ideal transformer
+6. Practical transformer
+7. Step-up transformer
+8. Step-down transformer
+9. Core-type transformer
+10. Shell-type transformer
+11. Equivalent circuit
+12. No-load test
+13. Open-circuit test
+14. Short-circuit test
+15. Copper loss
+16. Core loss
+17. Voltage regulation
+18. Efficiency
+19. Autotransformer
+20. Three-phase transformer
+21. Transformer connections
+22. Parallel operation
+34. DC machines
+1. DC generator
+2. DC motor
+3. Construction of DC machines
+4. Armature
+5. Field winding
+6. Commutator
+7. Brushes
+8. Back EMF
+9. EMF equation
+10. Torque equation
+11. Armature reaction
+12. Commutation
+13. Separately excited DC motor
+14. Shunt motor
+15. Series motor
+16. Compound motor
+17. Speed control
+18. Starting methods
+19. Characteristics
+20. Losses and efficiency
+35. AC machines
+1. Rotating magnetic field
+2. Three-phase induction motor
+3. Single-phase induction motor
+4. Synchronous motor
+5. Synchronous generator
+6. Alternator
+7. Slip
+8. Synchronous speed
+9. Rotor
+10. Stator
+11. Starting methods
+12. Torque-speed characteristics
+13. Star-delta starting
+14. DOL starting
+15. Speed control
+16. Power factor improvement
+17. Hunting
+18. Pull-in torque
+19. Pull-out torque
+20. Efficiency and losses
+36. Special electrical machines
+1. Stepper motor
+2. Servo motor
+3. BLDC motor
+4. Permanent Magnet Synchronous Motor (PMSM)
+5. Switched Reluctance Motor (SRM)
+6. Universal motor
+7. Linear induction motor
+8. Single-phase synchronous motor
+9. Repulsion motor
+10. Hysteresis motor
+PART 10 – Power electronics
+Power electronics deals with converting and controlling electrical power using semiconductor devices.
+37. Power electronic converters
+1. AC to DC converter (Rectifier)
+2. DC to DC converter (Chopper)
+3. DC to AC converter (Inverter)
+4. AC to AC converter
+5. Controlled rectifier
+6. Uncontrolled rectifier
+7. Semi-controlled rectifier
+8. Fully controlled rectifier
+9. Single-phase rectifier
+10. Three-phase rectifier
+11. Buck converter
+12. Boost converter
+13. Buck-boost converter
+14. Flyback converter
+15. Forward converter
+16. Push-pull converter
+17. Half-bridge converter
+18. Full-bridge converter
+19. Single-phase inverter
+20. Three-phase inverter
+21. PWM inverter
+22. Cycloconverter
+23. AC voltage controller
+24. Frequency converter
+25. SMPS (Switched Mode Power Supply)
+26. UPS (Uninterruptible Power Supply)
+27. Battery charger circuits
+38. Power electronics fundamentals
+1. Power semiconductor switches
+2. Switching characteristics
+3. Turn-on time
+4. Turn-off time
+5. Switching losses
+6. Conduction losses
+7. Duty cycle
+8. Firing angle
+9. Commutation
+10. Pulse Width Modulation (PWM)
+11. Harmonics
+12. Total Harmonic Distortion (THD)
+13. Freewheeling diode
+14. Snubber circuit
+15. Gate driver circuit
+16. Heat dissipation
+17. Power factor in converters
+18. Isolation in power converters
+PART 11 – Electrical measurements and instruments
+39. Electrical measuring instruments
+
+
+
+
+7
+
+
+
+
+
+
+1. Ammeter
+2. Voltmeter
+3. Ohmmeter
+4. Multimeter
+5. Digital multimeter
+6. Analog multimeter
+7. Wattmeter
+8. Energy meter
+9. Power factor meter
+10. Frequency meter
+11. Clamp meter
+12. Megger
+13. Earth resistance tester
+14. LCR meter
+15. CRO
+16. Digital storage oscilloscope
+17. Function generator
+18. Signal generator
+19. Spectrum analyser
+20. Logic analyser
+21. Electronic counter
+22. Galvanometer
+23. Potentiometer (measuring instrument)
+24. Wheatstone bridge
+25. Kelvin double bridge
+26. Maxwell bridge
+27. Schering bridge
+28. Hay's bridge
+29. Anderson bridge
+30. Wien bridge
+31. CT
+32. PT
+33. Energy analyser
+34. Power quality analyser
+40. Measurement concepts
+1. Accuracy
+2. Precision
+3. Resolution
+4. Sensitivity
+5. Range
+6. Span
+7. Linearity
+8. Repeatability
+9. Reproducibility
+10. Hysteresis error
+11. Instrument loading effect
+12. Systematic error
+13. Random error
+14. Gross error
+15. Calibration
+16. Absolute error
+17. Relative error
+18. Percentage error
+19. Least count
+20. Instrument standards
+21. Measurement uncertainty
+PART 12 – Electrical wiring, protection and safety
+41. Electrical wiring fundamentals
+1. Types of electrical wires
+2. Wire gauge
+3. Cable types
+4. Single-core cable
+5. Multi-core cable
+6. Live wire
+7. Neutral wire
+8. Earth wire
+9. Phase wire
+10. Earthing
+11. Grounding
+12. Pipe earthing
+13. Plate earthing
+14. Rod earthing
+15. Cable joints
+16. Electrical connectors
+17. Terminal connections
+18. Electrical distribution board
+19. Single-phase wiring
+20. Three-phase wiring
+21. Series and parallel wiring
+22. Domestic wiring
+23. Industrial wiring
+24. Wiring diagrams
+25. Electrical symbols
+26. Single-line diagrams
+27. Circuit diagrams
+42. Electrical protection
+1. Overcurrent protection
+2. Overload protection
+3. Short-circuit protection
+4. Earth fault protection
+5. Overvoltage protection
+6. Undervoltage protection
+7. Differential protection
+8. Thermal protection
+9. Lightning protection
+10. Surge protection
+11. Fuse protection
+12. Circuit breaker protection
+13. Relay protection
+14. Earthing protection
+15. Insulation protection
+16. Electrical isolation
+17. Electrical interlocking
+43. Electrical safety
+1. Electric shock
+2. Effects of electric shock
+3. Electrical burns
+4. Safe handling of electrical equipment
+5. Personal Protective Equipment (PPE)
+6. Lockout/Tagout (LOTO)
+7. First aid for electrical accidents
+8. Emergency isolation
+9. Fire safety
+10. Electrical safety standards
+11. Insulation resistance testing
+12. Safe laboratory practices
+PART 13 – Batteries and energy storage
+44. Battery fundamentals
+1. What is a battery?
+2. What is an electrochemical cell?
+3. Primary cell
+4. Secondary cell
+5. Battery capacity
+6. Ampere-hour rating
+7. Watt-hour rating
+8. State of Charge (SOC)
+9. State of Health (SOH)
+10. Depth of Discharge (DOD)
+11. Charging
+12. Discharging
+13. Battery internal resistance
+14. Battery efficiency
+15. Series battery connection
+16. Parallel battery connection
+17. Battery management system (BMS)
+45. Types of batteries
+1. Zinc-carbon battery
+2. Alkaline battery
+3. Lead-acid battery
+4. Nickel-cadmium battery
+5. Nickel-metal hydride battery
+6. Lithium-ion battery
+7. Lithium-polymer battery
+8. Lithium iron phosphate battery
+9. Sodium-ion battery
+10. Solid-state battery
+46. Renewable energy fundamentals
+1. Solar energy
+2. Solar photovoltaic cells
+3. Solar panels
+4. Solar inverters
+5. MPPT
+6. Solar charge controllers
+7. Wind energy
+8. Wind turbines
+9. Hydroelectric power
+10. Biomass energy
+11. Fuel cells
+12. Grid-connected systems
+13. Off-grid systems
+14. Hybrid renewable energy systems
+15. Net metering
+16. Energy storage systems
+PART 14 – Signals and systems fundamentals
+These topics are useful for EEE, ECE and Electrical & Computer Engineering students.
+47. Basic signals
+1. What is a signal?
+2. Continuous-time signal
+3. Discrete-time signal
+4. Analog signal
+5. Digital signal
+6. Periodic signal
+7. Aperiodic signal
+8. Even signal
+9. Odd signal
+10. Energy signal
+11. Power signal
+12. Unit step signal
+13. Unit impulse signal
+14. Ramp signal
+15. Exponential signal
+16. Sinusoidal signal
+17. Time shifting
+18. Time scaling
+19. Time reversal
+20. Signal addition
+21. Signal multiplication
+48. Basic systems
+1. What is a system?
+2. Linear system
+3. Nonlinear system
+4. Time-invariant system
+5. Time-varying system
+6. Causal system
+7. Non-causal system
+8. Stable system
+9. Unstable system
+10. Memoryless system
+11. Dynamic system
+12. Continuous-time system
+13. Discrete-time system
+14. Input-output relationship
+15. Impulse response
+16. Step response
+17. Convolution
+18. Laplace transform
+19. Fourier series
+20. Fourier transform
+21. Z-transform
+22. Transfer function
+PART 15 – Mathematical tools for electrical engineering
+A student needs these mathematical concepts to understand and solve the above topics.
+49. Basic mathematics
+1. Algebra
+2. Fractions
+3. Ratios and proportions
+4. Exponents
+5. Logarithms
+6. Trigonometry
+7. Angles
+8. Radians and degrees
+9. Sine, cosine and tangent
+10. Complex numbers
+11. Rectangular form
+12. Polar form
+13. Euler's formula
+14. Matrices
+15. Determinants
+16. Simultaneous equations
+17. Differentiation
+18. Integration
+19. Differential equations
+20. Partial fractions
+50. Engineering mathematics applications
+1. Phasor calculations
+2. Complex impedance calculations
+3. Differentiation of electrical waveforms
+4. Integration of current and voltage
+5. First-order differential equations
+6. Second-order differential equations
+7. Exponential response calculations
+8. Laplace transform applications
+9. Fourier analysis
+10. Numerical methods for circuit analysis
+PART 16 – Practical laboratory skills
+This is a section I strongly recommend including because it connects theoretical learning with actual equipment.
+51. Practical experiments and skills
+1. Identifying electrical components
+2. Reading resistor colour codes
+3. Reading capacitor codes
+4. Identifying diode terminals
+5. Identifying transistor terminals
+6. Identifying IC pin configurations
+7. Using a breadboard
+8. Connecting a simple DC circuit
+9. Measuring voltage
+10. Measuring current
+11. Measuring resistance
+12. Testing continuity
+13. Testing a diode using a multimeter
+14. Testing a transistor
+15. Measuring capacitance
+16. Measuring inductance
+17. Observing waveforms using an oscilloscope
+18. Using a function generator
+19. Building a rectifier circuit
+20. Building a voltage regulator
+21. Building transistor switching circuits
+22. Building an op-amp circuit
+23. Testing RC and RL circuits
+24. Performing series and parallel circuit experiments
+25. Testing electrical machines
+26. Performing transformer open-circuit and short-circuit tests
+27. Measuring power and power factor
+28. Performing three-phase measurements
+29. Understanding laboratory safety
+PART 17 – Additional important electrical network topics
+These topics are sometimes taught as separate units in Network Theory and Circuit Analysis.
+52. Two-port networks
+1. Introduction to two-port networks
+2. Input port and output port
+3. Open-circuit parameters
+4. Short-circuit parameters
+5. Impedance parameters (Z-parameters)
+6. Admittance parameters (Y-parameters)
+7. Hybrid parameters (h-parameters)
+8. Inverse hybrid parameters (g-parameters)
+9. Transmission parameters (ABCD parameters)
+10. Conversion between two-port parameters
+11. Series connection of two-port networks
+12. Parallel connection of two-port networks
+13. Cascade connection
+14. Reciprocity conditions
+15. Symmetry conditions
+53. Network synthesis and filters
+1. Network analysis vs network synthesis
+2. Driving-point impedance
+3. Driving-point admittance
+4. Transfer function
+5. Positive real functions
+6. Foster's first form
+7. Foster's second form
+8. Cauer's first form
+9. Cauer's second form
+10. Low-pass filter
+11. High-pass filter
+12. Band-pass filter
+13. Band-stop filter
+14. Passive filters
+15. Active filters
+16. First-order filters
+17. Second-order filters
+PART 18 – Important electrical formulas and derived quantities
+These should be available as a separate formula reference in your platform.
+Topic	Formula
+Current	\(I=Q/t\)
+Ohm's Law	\(V=IR\)
+Resistance	\(R=\rho L/A\)
+Power	\(P=VI\)
+Electrical energy	\(W=Pt\)
+Series resistance	\(R_T=R_1+R_2+\cdots\)
+Parallel resistance	\(\frac{1}{R_T}=\frac{1}{R_1}+\frac{1}{R_2}+\cdots\)
+Capacitance	\(C=Q/V\)
+Capacitor energy	\(W=\frac12 CV^2\)
+Inductor voltage	\(V=L\frac{di}{dt}\)
+Inductor energy	\(W=\frac12 LI^2\)
+Frequency	\(f=1/T\)
+Angular frequency	\(\omega=2\pi f\)
+Inductive reactance	\(X_L=2\pi fL\)
+Capacitive reactance	\(X_C=\frac{1}{2\pi fC}\)
+Impedance	\(Z=R+jX\)
+AC real power	\(P=VI\cos\phi\) (single-phase RMS values)
+AC reactive power	\(Q=VI\sin\phi\) (single-phase RMS values)
+Apparent power	\(S=VI\) (single-phase RMS values)
+Resonant frequency	\(f_r=\frac{1}{2\pi\sqrt{LC}}\)
+Time constant of RC	\(\tau=RC\)
+Time constant of RL	\(\tau=L/R\)
+Synchronous speed	\(N_s=120f/P\)
+Slip	\(s=(N_s-N_r)/N_s\)
+Transformer ratio	\(V_1/V_2=N_1/N_2\) (ideal transform
